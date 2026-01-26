@@ -1,2 +1,0 @@
-llm-memory-engine is a backend focused project which explores how long term and structured memory can be designed for LLM agents. 
-It uses LangGraph to orchestrate memory decisions across user sessions, with clear boundaries between state, policy, and persistence. 
